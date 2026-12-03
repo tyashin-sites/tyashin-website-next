@@ -9,7 +9,6 @@ const RUNS_ON = [
   'Next.js',
   'OpenNext',
   'MongoDB Atlas',
-  'Lovable',
   'TanStack Start',
   'R2 Storage',
 ];
@@ -18,7 +17,7 @@ export default function LogoMarquee() {
   return (
     <section className="border-ink-line bg-ink-soft/40 relative border-y py-8">
       <p className="mb-6 text-center text-xs uppercase tracking-[0.25em] text-white/50">
-        Ports from · runs on · pays out through
+        Runs on · pays out through
       </p>
       <div className="relative">
         {/* edge fades */}

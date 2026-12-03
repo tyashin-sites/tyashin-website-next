@@ -14,7 +14,7 @@ export const FAQS: FaqItem[] = [
     a: "It's more than that. Tyashin generates a real site, then runs the business behind it — store, CRM, AI chatbot, SEO, content, analytics and payments. The site is the starting line, not the finish.",
   },
   {
-    q: 'Can I bring a site I built in Lovable, Bolt or React?',
+    q: 'Can I bring a site I built with an AI app builder or in React?',
     a: 'Yes. We port your existing storefront into a server-rendered, indexable site on the edge, wired to payments, CRM and the chatbot — turning a good-looking prototype into a real business.',
   },
   {

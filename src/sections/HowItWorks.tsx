@@ -9,7 +9,7 @@ const STEPS = [
     n: '01',
     icon: Upload,
     title: 'Bring or port your site',
-    body: 'Already built it in Lovable, Bolt, or plain React? We port it to SSR — indexable, fast, on the edge. Or start from a Tyashin template.',
+    body: 'Already built it with an AI app builder or in plain React? We port it to SSR — indexable, fast, on the edge. Or start from a Tyashin template.',
   },
   {
     n: '02',

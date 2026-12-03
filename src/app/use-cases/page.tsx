@@ -5,7 +5,7 @@ import Button from '@/components/Button';
 export const metadata = pageMetadata({
   title: 'Use cases — launch, sell direct & get found',
   description:
-    'Launch a D2C brand, sell beyond marketplaces, turn a Lovable prototype into a real store, get found on Google and AI search, or ship client sites faster.',
+    'Launch a D2C brand, sell beyond marketplaces, turn an AI-built prototype into a real store, get found on Google and AI search, or ship client sites faster.',
   path: '/use-cases',
 });
 
@@ -42,7 +42,7 @@ const SCENARIOS = [
     eyebrow: 'Making it real',
     title: 'Turn a prototype into a real business',
     situation:
-      'You built something in Lovable, Bolt, or React. It looks great — but it does not rank, it cannot take money, and there is nothing behind it.',
+      'You built something with an AI app builder or in React. It looks great — but it does not rank, it cannot take money, and there is nothing behind it.',
     hard: 'Client-rendered prototypes are hard for search engines to index, and there is no backend for orders, enquiries, or customers.',
     how: 'We port it into a server-rendered, indexable site on the edge and wire it to payments, CRM and support — keeping the design you already have.',
     outcome: 'The same look, now an actual business that gets found and sells.',

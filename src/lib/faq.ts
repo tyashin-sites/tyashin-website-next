@@ -53,7 +53,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     title: 'Moving an existing site',
     items: [
       {
-        q: 'Can I bring a site I built in Lovable, Bolt, or React?',
+        q: 'Can I bring a site I built with an AI app builder or in React?',
         a: 'Yes — this is one of the most common ways people start. We port your existing storefront into a server-rendered, indexable site on the edge and wire it to payments, CRM and the chatbot, turning a good-looking prototype into a working business.',
       },
       {

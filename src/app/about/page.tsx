@@ -56,7 +56,7 @@ export default function AboutPage() {
               serving customers.
             </p>
             <p>
-              Tyashin brings it into one platform: port a design from Lovable or Bolt, make it
+              Tyashin brings it into one platform: port a design from an AI app builder, make it
               a fast server-rendered site on the edge, and switch on AI chat, automated SEO and
               blogging, payments, and analytics as you need them. It&rsquo;s built for speed,
               discoverability, and the economics of real-world businesses — in every market
