@@ -50,7 +50,7 @@ export default function Hero() {
           style={{ animationDelay: '0.05s' }}
         >
           <Sparkles className="text-cyan-glow h-3.5 w-3.5" />
-          Built it in Lovable or Bolt? Make it real.
+          Built your site with an AI app builder? Make it real.
           <ArrowRight className="h-3 w-3" />
         </a>
 

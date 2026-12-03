@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     template: "%s · Tyashin",
   },
   description:
-    "Bring your site or port it from Lovable. Tyashin runs the AI chatbot that sells, the SEO autopilot that gets you found, and payments in every market.",
+    "Bring your site or port the one you built with an AI app builder. Tyashin runs the AI chatbot that sells, the SEO autopilot that gets you found, and payments in every market.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Tyashin — AI growth & commerce OS",
