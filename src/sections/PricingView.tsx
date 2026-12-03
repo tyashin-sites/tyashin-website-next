@@ -10,6 +10,7 @@ import {
   estimatePlan,
   formatMoney,
   formatNumber,
+  PRICING_NOTES_FALLBACK,
   type AllPricingV2,
   type PlanV2,
 } from '@/lib/pricing';
@@ -74,9 +75,13 @@ export default function PricingView({ initial }: { initial: InitialPricing }) {
         <Reveal>
           <ul className="mx-auto mt-8 grid max-w-4xl gap-x-8 gap-y-2 text-sm text-white/55 sm:grid-cols-2">
             {[
-              'Traffic is a soft limit. We never take a site down for traffic.',
+              // The platform's own sentences (GET /billing/all-pricing `notes`), so
+              // the page and Aria say the same words (tyashin-platform#145).
+              ...(data.notes ?? PRICING_NOTES_FALLBACK).traffic,
               'Monthly credits reset each month. Unused ones expire at month end.',
-              "A new site's first build is free.",
+              ...[(data.notes ?? PRICING_NOTES_FALLBACK).freeBuild].filter(
+                (l): l is string => Boolean(l)
+              ),
               'Prices exclude taxes. GST or VAT is added at checkout.',
             ].map((line) => (
               <li key={line} className="flex items-start gap-2.5">

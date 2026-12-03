@@ -1,5 +1,11 @@
 import type { FaqItem } from '@/sections/FAQ';
-import { fallbackPricing, formatMoney, formatNumber as fmt, type PlanV2 } from './pricing';
+import {
+  fallbackPricing,
+  formatMoney,
+  formatNumber as fmt,
+  PRICING_NOTES_FALLBACK,
+  type PlanV2,
+} from './pricing';
 
 export type FaqGroup = { title: string; items: FaqItem[] };
 
@@ -12,6 +18,9 @@ export type FaqGroup = { title: string; items: FaqItem[] };
 const USD = fallbackPricing('USD');
 const TOPUP = USD.topup;
 const FREE = USD.plans[0];
+const NOTES = USD.notes ?? PRICING_NOTES_FALLBACK;
+const EDIT_COST = USD.creditExamples.find((c) => c.op === 'studio.edit')?.credits ?? 0;
+const FREE_EDITS = EDIT_COST > 0 ? Math.floor(FREE.creditsPerMonth / EDIT_COST) : 0;
 const APPROX_OPS = new Set(['site_edit']);
 /** Lower-case the first letter for mid-sentence use, leaving acronyms (AI, SEO, SSL, CRM) alone. */
 const lower = (s: string) => (/^[A-Z]{2}/.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1));
@@ -95,11 +104,15 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: 'What happens if I go over my traffic limit?',
-        a: 'Nothing breaks. Traffic is a soft limit, and we never take a site down for traffic. If you keep going over month after month, we will ask you to move to the plan that fits.',
+        a: `Nothing breaks. ${NOTES.traffic.join(' ')}`,
       },
       {
         q: 'Is the first build free?',
-        a: "Yes. A new site's first build is free and does not use credits, so you see your site before you pay anything.",
+        a: `Yes. ${NOTES.freeBuild ?? ''} It does not use your monthly credits, so you see your site before you pay anything.`,
+      },
+      {
+        q: 'Can I edit my site by describing changes on the Free plan?',
+        a: `Yes. Changing your site by describing what you want works on every plan, Free included, and is paid in AI credits like all AI work. A site edit costs ${fmt(EDIT_COST)} credits, so the Free plan's ${fmt(FREE.creditsPerMonth)} credits a month cover about ${FREE_EDITS} edits. If you need more, buy a top-up or move up a plan.`,
       },
       {
         q: 'Is there a free plan?',
