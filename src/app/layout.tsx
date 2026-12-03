@@ -46,7 +46,18 @@ export const metadata: Metadata = {
       "Make your storefront a self-growing business. AI chatbot, SEO autopilot and global payments, with every feature on every plan.",
     images: [OG_IMAGE.url],
   },
-  icons: { icon: "/favicon.svg" },
+  // Paper-plane mark (official logo since 30 Nov 2026). PNG/ICO first: the SVG
+  // at /favicon.svg is the full traced mark (91 KB) and is kept only so the
+  // old URL never serves the retired "T" again.
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/brand/favicon-32.png", type: "image/png", sizes: "32x32" },
+      { url: "/brand/favicon-48.png", type: "image/png", sizes: "48x48" },
+      { url: "/brand/tyashin-mark-192.png", type: "image/png", sizes: "192x192" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export const viewport: Viewport = {
