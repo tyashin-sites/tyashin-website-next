@@ -89,7 +89,7 @@ export default function Hero() {
         </div>
 
         <p className="hero-in mt-6 text-xs text-white/50" style={{ animationDelay: '0.48s' }}>
-          No card required · Your first website build is free · Multi-currency payments built in
+          Free first website build · Verify your email, no card needed · Multi-currency payments built in
         </p>
       </motion.div>
 
