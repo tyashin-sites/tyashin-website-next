@@ -49,7 +49,21 @@ export interface AllPricingV2 {
   included: string[];
   creditExamples: Array<{ op: string; label: string; credits: number }>;
   enterprise: { contactUrl: string };
+  /**
+   * Sentences the platform wants printed word for word (Aria says the same).
+   * Absent on an older API; PRICING_NOTES_FALLBACK below is used then.
+   */
+  notes?: { freeBuild: string | null; traffic: string[] };
 }
+
+/** Used when the API (or the fallback snapshot) has no `notes` yet. */
+export const PRICING_NOTES_FALLBACK: { freeBuild: string | null; traffic: string[] } = {
+  freeBuild: 'Your first website build is free. Verify your email, no card needed.',
+  traffic: [
+    'Traffic is a soft limit. We never take a site down for traffic.',
+    'If you keep going over month after month, we will ask you to move to the plan that fits.',
+  ],
+};
 
 export interface PricingResult {
   data: AllPricingV2;

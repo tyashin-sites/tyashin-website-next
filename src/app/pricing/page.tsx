@@ -7,7 +7,7 @@ import CTA from "@/sections/CTA";
 export const metadata = pageMetadata({
   title: "Pricing: one plan, every feature included",
   description:
-    "One subscription per business, sized by your traffic. Every feature is on every plan and AI work is paid in credits. Free to start, no card, and your first site build is free.",
+    "One subscription per business, sized by your traffic. Every feature is on every plan and AI work is paid in credits. Free to start. Your first website build is free: verify your email, no card needed.",
   path: "/pricing",
 });
 
