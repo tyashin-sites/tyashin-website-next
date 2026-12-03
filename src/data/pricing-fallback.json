@@ -5,10 +5,15 @@
       "plan": "free",
       "name": "Free",
       "visitsPerMonth": 5000,
-      "creditsPerMonth": 300,
+      "creditsPerMonth": 1000,
       "sites": 1,
       "seats": 1,
       "typicalMonth": [
+        {
+          "op": "studio.edit",
+          "label": "Site edit",
+          "count": 2
+        },
         {
           "op": "blog.post",
           "label": "AI blog post with cover image",
@@ -22,12 +27,13 @@
       ],
       "featureLines": [
         "5,000 visits a month",
-        "300 AI credits a month",
+        "1,000 AI credits a month",
         "1 site",
         "1 team seat",
         "Every feature included",
         "Connect your own domain",
-        "Your first website build, free"
+        "Your first website build, free (verified email)",
+        "Change your site by describing what you want"
       ]
     },
     {
