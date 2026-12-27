@@ -25,7 +25,7 @@ export default function PrivacyPage() {
           <h1 className="mt-4 text-4xl font-semibold sm:text-5xl">
             Privacy <span className="text-gradient">Policy</span>
           </h1>
-          <p className="mt-5 text-white/55">Last updated: 3 November 2026</p>
+          <p className="mt-5 text-white/55">Last updated: 27 December 2026</p>
           <p className="mt-2 text-white/55">
             <a
               href="/privacy/hi"
@@ -220,8 +220,9 @@ export default function PrivacyPage() {
                 <strong>Cloudflare, Inc.</strong> (United States; global network). Hosts and
                 delivers tyashin.com, the admin app, our customers' sites and our API. Holds
                 site data such as form submissions, chat conversations and analytics, stores
-                uploaded files, protects against attacks, and runs the servers behind Website
-                Studio.
+                uploaded files, protects against attacks, runs the servers behind Website
+                Studio, and runs the search that finds answers for the chat assistant in a
+                site's knowledge base.
               </li>
               <li>
                 <strong>MongoDB, Inc.</strong> (MongoDB Atlas, hosted on Google Cloud in Mumbai,
@@ -243,20 +244,31 @@ export default function PrivacyPage() {
                 to their own customers, such as order confirmations.
               </li>
               <li>
-                <strong>Google LLC</strong> (Google Workspace; United States and other
-                countries). Our company email, including contact@aapastech.com and
-                hello@tyashin.com.
+                <strong>Google LLC</strong> (Google Workspace and Gemini; United States and
+                other countries). Our company email, including contact@aapastech.com and
+                hello@tyashin.com. Gemini also answers questions for AI Answer Visibility, the
+                feature that checks whether AI assistants mention a business. For that it
+                receives the questions the business chose to track.
               </li>
               <li>
-                <strong>OpenAI</strong> (United States). Writes the chat assistant's replies on
-                sites that use our chatbot, including tyashin.com, creates images for blog
-                posts and powers some SEO and writing features. It receives the chat messages
-                and site content these features need.
+                <strong>Anthropic</strong> (United States). Writes the chat assistant's replies
+                on sites that use our chatbot, including tyashin.com. Writes blog posts, powers
+                our SEO and writing features, builds sites in Website Studio, powers AI editing
+                in the site editor, fixes failed site builds and answers questions for AI
+                Answer Visibility. It receives the chat messages, briefs, site content and code
+                these features need.
               </li>
               <li>
-                <strong>Anthropic</strong> (United States). Builds sites in Website Studio,
-                writes blog posts, powers AI editing in the site editor and fixes failed site
-                builds. It receives the briefs, site content and code these features need.
+                <strong>Replicate, LLC</strong> (United States). Runs the AI model that creates
+                images for blog posts and sites. It receives the description of the image and,
+                for product scenes, the product photos. Google makes the model and may also
+                process them to create the image.
+              </li>
+              <li>
+                <strong>OpenAI</strong> (United States). Used only for AI Answer Visibility,
+                which asks ChatGPT the questions a business chose to track. It receives those
+                questions and the business's city and country. It does not receive chat
+                messages or data about visitors.
               </li>
               <li>
                 <strong>GitHub, Inc.</strong> (United States). Stores the source code of the
