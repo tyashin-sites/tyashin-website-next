@@ -55,7 +55,12 @@ export async function POST(req: NextRequest) {
   try {
     upstream = await fetch(tyashinApiUrl('/newsletter/public/subscribe'), {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'X-API-Key': apiKey },
+      headers: {
+        'Content-Type': 'application/json',
+        'X-API-Key': apiKey,
+        // Signed by dispatch; lets the platform see the visitor, not this Worker.
+        'X-Tyashin-Visitor': req.headers.get('x-tyashin-visitor') ?? '',
+      },
       body: JSON.stringify({
         email,
         source: (body.source || 'marketing-site-footer').slice(0, 80),
